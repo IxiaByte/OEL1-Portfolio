@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "TableTap",
+    "category": "web",
+    "year": 2026,
+    "stack": ["Next.js", "Node.js", "MongoDB"],
+    "description": "Hardware-integrated QR table ordering and budget-companion ecosystem pitched at the Zindigi Prize MAJU Campus Round."
+  },
+  {
+    "id": 2,
+    "title": "UniNexus",
+    "category": "web",
+    "year": 2026,
+    "stack": ["React", "PHP", "MySQL"],
+    "description": "Role-based university engagement platform delivered as Scrum Master and Frontend Lead."
+  },
+  {
+    "id": 3,
+    "title": "IxiaNode",
+    "category": "web",
+    "year": 2026,
+    "stack": ["Product Design", "Full-Stack"],
+    "description": "Verified extracurricular ledger and e-transcript platform. CODEFEST Pitch Winner and TeknoFest qualifier."
+  },
+  {
+    "id": 4,
+    "title": "PyroRoute",
+    "category": "systems",
+    "year": 2026,
+    "stack": ["C++", "Graph Algorithms"],
+    "description": "Hybrid Dinic-Dijkstra algorithmic framework for real-time wildfire evacuation routing."
+  },
+  {
+    "id": 5,
+    "title": "Smart Water Controller",
+    "category": "hardware",
+    "year": 2026,
+    "stack": ["Multisim", "Proteus", "DLD"],
+    "description": "Sequential utility-sensed water distribution controller with hardware-enforced dry-run protection."
+  }
+]
