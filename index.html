@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syeda Ariba Bukhari | IxiaByte — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Ixia<span>Byte</span>.</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Stack</a>
+      <a href="#projects">Projects</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content reveal">
+      <p class="eyebrow">Karachi, Pakistan &middot; BSCS '28</p>
+      <h1>Syeda Ariba<br>Bukhari</h1>
+      <p class="tagline">
+        Full Stack Developer &middot; <span id="typedText"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-bio">
+        5th Semester Computer Science student at Muhammad Ali Jinnah University (3.90 CGPA),
+        building practical full stack systems, exploring cybersecurity &amp; Linux, and leading
+        campus communities with execution first focus.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Explore Work</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <aside class="ledger-card" aria-label="Syndicate Calling Card">
+        <div class="ledger-top">
+          <span class="ledger-code">IX-SAB</span>
+          <span class="wax-seal" aria-hidden="true">IX</span>
+        </div>
+
+        <div class="ledger-identity">
+          <p class="ledger-alias">IxiaByte</p>
+          <h2>Syeda Ariba Bukhari</h2>
+          <p class="ledger-sub">BSCS &rsquo;28 &middot; MAJU Karachi</p>
+        </div>
+
+        <ul class="ledger-specs">
+          <li><span>Standing</span><strong>3.90 CGPA</strong></li>
+          <li><span>Credentials</span><strong>Azure Developer &middot; IoT A+</strong></li>
+          <li><span>Command</span><strong>VP, MAJU Sports Society</strong></li>
+          <li><span>Territory</span><strong>Full Stack &middot; AI &middot; Linux</strong></li>
+        </ul>
+
+        <div class="ledger-note">
+          &ldquo;Quiet Rooms, Sharp Systems,Ideas in Terabytes, Execution in Clean Bytes.&rdquo;
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- About & Stats -->
+  <section id="about" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">01 / Profile</span>
+      <h2>Built on discipline, curiosity, and execution.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I bridge the gap between clean software engineering and real world impact.
+          Whether architecting role based web platforms or directing university wide sports
+          championships, I focus on systems that actually work under pressure.
+        </p>
+        <p>
+          Beyond code, I teach private and online FBISE students, mentor peers, and document
+          technical workflows and student mindset under <strong>@ixiaByte</strong>.
+        </p>
+      </div>
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <h3>3.90</h3>
+          <p>CGPA (BSCS)</p>
+        </div>
+        <div class="stat-card">
+          <h3>A+</h3>
+          <p>IoT (NAVTTC)</p>
+        </div>
+        <div class="stat-card">
+          <h3>5</h3>
+          <p>Featured Projects</p>
+        </div>
+        <div class="stat-card">
+          <h3>Azure</h3>
+          <p>Certified Dev</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="section-header reveal">
+      <span class="section-tag">02 / Technical Stack</span>
+      <h2>Tools &amp; technologies I build with.</h2>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <h3>Web &amp; Full Stack</h3>
+        <div class="tags">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          <span>React</span><span>Next.js</span><span>Node.js</span>
+          <span>Tailwind</span><span>PHP</span><span>Vercel</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Systems &amp; Core</h3>
+        <div class="tags">
+          <span>C / C++</span><span>Python</span><span>8086 Assembly</span>
+          <span>Ubuntu Linux</span><span>Git &amp; GitHub</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Databases &amp; Tools</h3>
+        <div class="tags">
+          <span>SQL Server</span><span>MySQL</span><span>MongoDB</span>
+          <span>Google Apps Script</span><span>Multisim</span><span>Proteus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">03 / Selected Work</span>
+      <h2>Projects that solve real problems.</h2>
+    </div>
+
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Full Stack</button>
+      <button class="filter-btn" data-filter="systems">Systems &amp; Algos</button>
+      <button class="filter-btn" data-filter="hardware">Hardware</button>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card reveal" data-category="web">
+        <div class="project-top">
+          <span class="project-type">Full Stack MVP</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h3>TableTap</h3>
+        <p>Hardware integrated QR table ordering and budget companion ecosystem.</p>
+        <div class="project-stack">
+          <span>Next.js</span><span>Node.js</span><span>MongoDB</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="web">
+        <div class="project-top">
+          <span class="project-type">Platform</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h3>UniNexus</h3>
+        <p>Role based university engagement platform delivered as Scrum Master and Frontend Lead to streamline campus collaboration.</p>
+        <div class="project-stack">
+          <span>React</span><span>PHP</span><span>MySQL</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="web">
+        <div class="project-top">
+          <span class="project-type">Venture Pitch</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h3>IxiaNode</h3>
+        <p>Verified extracurricular ledger and E-transcript platform. CODEFEST Pitch Winner &amp; direct qualifier for TeknoFest.</p>
+        <div class="project-stack">
+          <span>Product Design</span><span>Full Stack</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="systems">
+        <div class="project-top">
+          <span class="project-type">Research</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h3>PyroRoute</h3>
+        <p>Hybrid Dinic Dijkstra algorithmic framework designed for real-time wildfire evacuation routing and capacity flow.</p>
+        <div class="project-stack">
+          <span>C++</span><span>Graph Algorithms</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="hardware">
+        <div class="project-top">
+          <span class="project-type">Digital Logic</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h3>Smart Water Controller</h3>
+        <p>Sequential utility-sensed water distribution controller featuring hardware enforced dry run protection.</p>
+        <div class="project-stack">
+          <span>Multisim</span><span>Proteus</span><span>DLD</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Leadership & Experience -->
+  <section id="leadership" class="section section-alt">
+    <div class="section-header reveal">
+      <span class="section-tag">04 / Impact &amp; Leadership</span>
+      <h2>Stepping into gaps and leading from the front.</h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <span class="timeline-date">2026 — Present</span>
+        <h3>VP &amp; Acting Chairperson, MAJU Sports Society</h3>
+        <p>Restructured organizational hierarchy into a unified presidential model, rebranded MSS, and directed events including Takra e Jori, Freedom Face Off 2026.</p>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-date">2026</span>
+        <h3>Marketing Intern, Directorate of Marketing (MAJU)</h3>
+        <p>Executed content strategy, social outreach, and served as Lead Organizer for events during a six week campus internship.</p>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-date">2026 — Present</span>
+        <h3>Cyber Security Member, ACM MAJU</h3>
+        <p>Switched into the cyber security track to support defensive awareness, event outreach, invitations, and execution for campus computing events including MAJU Code Craft.</p>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-date">Ongoing</span>
+        <h3>Private &amp; Online Academic Tutor</h3>
+        <p>Teaching evening sessions in Karachi and online FBISE classes for students in Saudi Arabia with structured, step by step scaffolding.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="contact-box reveal">
+      <span class="section-tag">05 / Connect</span>
+      <h2>Let's build something meaningful.</h2>
+      <p>Open to collaborations, Tech projects, and creative opportunities.</p>
+      <div class="contact-links">
+        <a href="mailto:ixiabyte@gmail.com" class="btn btn-primary">Email Me</a>
+        <a href="https://github.com/IxiaByte" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        <a href="https://www.linkedin.com/in/syeda-ariba-bukhari-ixiabyte-5107632aa" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        <a href="https://instagram.com/ixiaByte" target="_blank" rel="noopener" class="btn btn-outline">@ixiaByte</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Syeda Ariba Bukhari (IxiaByte). Crafted with clean HTML, CSS &amp; JS.</p>
+  </footer>
+
+  <script src="js/script.js?v=3"></script>
+</body>
+</html>
